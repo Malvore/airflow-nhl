@@ -1,0 +1,35 @@
+# Airflow runtime state
+airflow.db
+logs/
+airflow-webserver.pid
+*.pid
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtualenvs (if any end up under this tree)
+.venv/
+venv/
+env/
+airflow-venv/
+
+# Environment / secrets files
+.env
+*.env
+profiles.yml
+*profiles.yml
+profiles/profiles.yml
+profiles/.user.yml
+dags/profiles/profiles.yml
+dags/profiles/.user.yml
+
+# OS/editor cruft
+.DS_Store
+*.swp
+
+# Other files
+airflow.cfg
+airflow.db
+airflow-webserver.pid
+dags/docker_example.py
